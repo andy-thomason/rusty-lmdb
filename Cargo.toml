@@ -1,0 +1,11 @@
+[package]
+name = "rusty-lmdb"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[dev-dependencies]
+#lmdb = "0.8.0"
+lmdb = { path = "lmdb-rs" }
+
